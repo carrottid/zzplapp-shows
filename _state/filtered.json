@@ -1613,7 +1613,7 @@
   "title": "연극라면",
   "genre": "연극",
   "from": "2021-01-14",
-  "to": "2026-12-31",
+  "to": "2027-01-31",
   "venue": "해피씨어터",
   "area": "서울특별시",
   "openRun": true,
@@ -27425,7 +27425,7 @@
   "title": "마하랑 떠나요, 수도SONG 세계여행",
   "genre": "뮤지컬",
   "from": "2025-02-15",
-  "to": "2026-12-31",
+  "to": "2027-01-31",
   "venue": "한국항공대학교",
   "area": "경기도",
   "openRun": true,
@@ -41464,8 +41464,8 @@
   "id": "PF299844",
   "title": "토끼와 거북이: 달려라 거북아!",
   "genre": "연극",
-  "from": "2026-09-12",
-  "to": "2026-11-01",
+  "from": "2026-09-11",
+  "to": "2026-12-13",
   "venue": "우리소극장 [의정부]",
   "area": "경기도",
   "age": "전체 관람가",
@@ -46058,7 +46058,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-24"
+  "since": "2026-11-24",
+  "checkedAt": "2026-12-08"
  },
  "PF306547": {
   "id": "PF306547",
@@ -46433,7 +46434,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-24"
+  "since": "2026-11-24",
+  "checkedAt": "2026-12-08"
  },
  "PF306842": {
   "id": "PF306842",
@@ -46867,7 +46869,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-24"
+  "since": "2026-11-24",
+  "checkedAt": "2026-12-08"
  },
  "PF307199": {
   "id": "PF307199",
@@ -46903,7 +46906,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-24"
+  "since": "2026-11-24",
+  "checkedAt": "2026-12-08"
  },
  "PF307209": {
   "id": "PF307209",
@@ -46921,7 +46925,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-24"
+  "since": "2026-11-24",
+  "checkedAt": "2026-12-08"
  },
  "PF307218": {
   "id": "PF307218",
@@ -46939,7 +46944,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-24"
+  "since": "2026-11-24",
+  "checkedAt": "2026-12-08"
  },
  "PF307234": {
   "id": "PF307234",
@@ -46957,7 +46963,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-24"
+  "since": "2026-11-24",
+  "checkedAt": "2026-12-08"
  },
  "PF307250": {
   "id": "PF307250",
@@ -46974,7 +46981,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-24"
+  "since": "2026-11-24",
+  "checkedAt": "2026-12-08"
  },
  "PF307251": {
   "id": "PF307251",
@@ -47010,7 +47018,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-24"
+  "since": "2026-11-24",
+  "checkedAt": "2026-12-08"
  },
  "PF307267": {
   "id": "PF307267",
@@ -47028,7 +47037,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-24"
+  "since": "2026-11-24",
+  "checkedAt": "2026-12-08"
  },
  "PF307279": {
   "id": "PF307279",
@@ -47045,7 +47055,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-24"
+  "since": "2026-11-24",
+  "checkedAt": "2026-12-08"
  },
  "PF307282": {
   "id": "PF307282",
@@ -47063,7 +47074,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-24"
+  "since": "2026-11-24",
+  "checkedAt": "2026-12-08"
  },
  "PF307325": {
   "id": "PF307325",
@@ -48183,5 +48195,127 @@
    "venue_not_listed"
   ],
   "since": "2026-12-05"
+ },
+ "PF308287": {
+  "id": "PF308287",
+  "title": "미스 줄리",
+  "genre": "연극",
+  "from": "2026-12-12",
+  "to": "2026-12-20",
+  "venue": "한바탕 소극장",
+  "area": "서울특별시",
+  "age": "만 14세 이상",
+  "hall": "한바탕 소극장 (한바탕 소극장)",
+  "facilityId": "FC003776",
+  "producer": "극단 한바탕",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-08"
+ },
+ "PF308302": {
+  "id": "PF308302",
+  "title": "어느날 체홉단편선",
+  "genre": "연극",
+  "from": "2026-12-09",
+  "to": "2026-12-20",
+  "venue": "안똔체홉극장",
+  "area": "서울특별시",
+  "age": "12세 이상",
+  "hall": "안똔체홉극장 (안똔체홉극장)",
+  "facilityId": "FC001137",
+  "producer": "극단 어느날, 안똔체홉극장",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-08"
+ },
+ "PF308321": {
+  "id": "PF308321",
+  "title": "산타의 웃음 선물",
+  "genre": "연극",
+  "from": "2026-12-19",
+  "to": "2026-12-27",
+  "venue": "우리소극장 [의정부]",
+  "area": "경기도",
+  "detailed": false,
+  "reasons": [
+   "venue_blocked"
+  ],
+  "since": "2026-12-08"
+ },
+ "PF308388": {
+  "id": "PF308388",
+  "title": "그 밤과 친구들",
+  "genre": "연극",
+  "from": "2026-12-24",
+  "to": "2026-12-27",
+  "venue": "대학로 스카이씨어터",
+  "area": "서울특별시",
+  "age": "15세 이상",
+  "hall": "대학로 스카이씨어터 (2관(5층 구 JK아트홀))",
+  "facilityId": "FC001091",
+  "producer": "너스레",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-08"
+ },
+ "PF308389": {
+  "id": "PF308389",
+  "title": "백설공주",
+  "genre": "뮤지컬",
+  "from": "2026-12-29",
+  "to": "2027-02-14",
+  "venue": "동아백화점 아트홀",
+  "area": "대구광역시",
+  "age": "24개월 이상",
+  "hall": "동아백화점 아트홀 (동아백화점 아트홀)",
+  "facilityId": "FC001552",
+  "producer": "극단 CT, 봉컴퍼니",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-08"
+ },
+ "PF308396": {
+  "id": "PF308396",
+  "title": "타임",
+  "genre": "연극",
+  "from": "2027-01-09",
+  "to": "2027-03-07",
+  "venue": "상상아트홀 [대전]",
+  "area": "대전광역시",
+  "age": "만 7세 이상",
+  "hall": "상상아트홀 [대전] (상상아트홀 [대전] )",
+  "facilityId": "FC000185",
+  "producer": "극단 돼지",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-08"
+ },
+ "PF308416": {
+  "id": "PF308416",
+  "title": "밑바닥에서",
+  "genre": "연극",
+  "from": "2026-12-22",
+  "to": "2026-12-27",
+  "venue": "나인진홀 (구.청년극장)",
+  "area": "서울특별시",
+  "age": "만 15세 이상",
+  "hall": "나인진홀 (구.청년극장) (나인진홀 3관(5F))",
+  "facilityId": "FC001121",
+  "producer": "극단 연호",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-08"
  }
 }
