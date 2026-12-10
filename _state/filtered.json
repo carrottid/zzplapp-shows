@@ -3027,7 +3027,7 @@
   "title": "뷰티풀라이프",
   "genre": "연극",
   "from": "2016-10-02",
-  "to": "2026-12-31",
+  "to": "2027-01-31",
   "venue": "JTN 아트홀(구. 대학로예술마당)",
   "area": "서울특별시",
   "openRun": true,
@@ -44659,7 +44659,7 @@
    "kids_all_ages"
   ],
   "since": "2026-11-12",
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-10"
  },
  "PF305108": {
   "id": "PF305108",
@@ -45195,7 +45195,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-12",
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-10"
  },
  "PF305718": {
   "id": "PF305718",
@@ -45214,7 +45214,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-12",
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-10"
  },
  "PF305735": {
   "id": "PF305735",
@@ -45233,7 +45233,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-12",
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-10"
  },
  "PF305746": {
   "id": "PF305746",
@@ -45307,7 +45307,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-12",
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-10"
  },
  "PF305827": {
   "id": "PF305827",
@@ -45359,7 +45359,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-12",
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-10"
  },
  "PF305835": {
   "id": "PF305835",
@@ -45378,7 +45378,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-12",
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-10"
  },
  "PF305847": {
   "id": "PF305847",
@@ -45397,7 +45397,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-12",
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-10"
  },
  "PF305853": {
   "id": "PF305853",
@@ -45449,7 +45449,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-12",
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-10"
  },
  "PF305898": {
   "id": "PF305898",
@@ -45522,7 +45522,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-12",
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-10"
  },
  "PF305931": {
   "id": "PF305931",
@@ -45595,7 +45595,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-12",
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-10"
  },
  "PF306008": {
   "id": "PF306008",
@@ -45643,7 +45643,7 @@
   "to": "2026-12-13",
   "venue": "광화문아트홀",
   "area": "서울특별시",
-  "age": "만 7세 이상",
+  "age": "8세 이상",
   "hall": "광화문아트홀 (광화문아트홀)",
   "facilityId": "FC001177",
   "producer": "달팽이주파수",
@@ -45652,7 +45652,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-12",
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-10"
  },
  "PF306141": {
   "id": "PF306141",
@@ -45671,7 +45671,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-12",
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-10"
  },
  "PF306161": {
   "id": "PF306161",
@@ -45690,7 +45690,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-12",
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-10"
  },
  "PF306164": {
   "id": "PF306164",
@@ -46857,6 +46857,24 @@
   "since": "2026-11-21",
   "checkedAt": "2026-12-05"
  },
+ "PF307133": {
+  "id": "PF307133",
+  "title": "비트드라마, 블랙홀 (BLACK HOLE)",
+  "genre": "뮤지컬",
+  "from": "2026-12-21",
+  "to": "2026-12-31",
+  "venue": "소극장 성북오름",
+  "area": "서울특별시",
+  "age": "전체 관람가",
+  "hall": "소극장 성북오름 (소극장 성북오름)",
+  "facilityId": "FC004866",
+  "producer": "극단 불휘",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-10"
+ },
  "PF307187": {
   "id": "PF307187",
   "title": "극단아리랑 40주년 기념 릴레이 페스티벌",
@@ -47117,7 +47135,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-26"
+  "since": "2026-11-26",
+  "checkedAt": "2026-12-10"
  },
  "PF307340": {
   "id": "PF307340",
@@ -47172,7 +47191,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-26"
+  "since": "2026-11-26",
+  "checkedAt": "2026-12-10"
  },
  "PF307394": {
   "id": "PF307394",
@@ -47190,7 +47210,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-26"
+  "since": "2026-11-26",
+  "checkedAt": "2026-12-10"
  },
  "PF307408": {
   "id": "PF307408",
@@ -47208,7 +47229,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-26"
+  "since": "2026-11-26",
+  "checkedAt": "2026-12-10"
  },
  "PF307466": {
   "id": "PF307466",
@@ -47225,7 +47247,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-26"
+  "since": "2026-11-26",
+  "checkedAt": "2026-12-10"
  },
  "PF307489": {
   "id": "PF307489",
@@ -48450,5 +48473,69 @@
    "venue_not_listed"
   ],
   "since": "2026-12-09"
+ },
+ "PF308532": {
+  "id": "PF308532",
+  "title": "꿈 복사 버그",
+  "genre": "연극",
+  "from": "2026-12-04",
+  "to": "2027-02-26",
+  "venue": "시윤아트홀",
+  "area": "서울특별시",
+  "openRun": true,
+  "detailed": false,
+  "reasons": [
+   "openrun_flag"
+  ],
+  "since": "2026-12-10"
+ },
+ "PF308553": {
+  "id": "PF308553",
+  "title": "수상한 놀이공원",
+  "genre": "연극",
+  "from": "2027-01-08",
+  "to": "2027-03-01",
+  "venue": "BNK부산은행 조은극장",
+  "area": "부산광역시",
+  "age": "10세 이상",
+  "hall": "BNK부산은행 조은극장 (2관)",
+  "facilityId": "FC001246",
+  "producer": "(주)조은아트플러스, 92.7, 조은문화마을",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-10"
+ },
+ "PF308570": {
+  "id": "PF308570",
+  "title": "귀신이 산다",
+  "genre": "연극",
+  "from": "2027-01-08",
+  "to": "2027-01-31",
+  "venue": "서연아트홀 (구. 인아소극장)",
+  "area": "서울특별시",
+  "detailed": false,
+  "reasons": [
+   "venue_blocked"
+  ],
+  "since": "2026-12-10"
+ },
+ "PF308578": {
+  "id": "PF308578",
+  "title": "마리 퀴리",
+  "genre": "뮤지컬",
+  "from": "2027-01-09",
+  "to": "2027-01-10",
+  "venue": "강릉아트센터 (구. 강릉문화예술관)",
+  "area": "강원특별자치도",
+  "age": "8세 이상",
+  "hall": "강릉아트센터 (구. 강릉문화예술관) (사임당홀 (대공연장) )",
+  "facilityId": "FC001787",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-10"
  }
 }
