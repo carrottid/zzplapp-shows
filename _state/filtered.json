@@ -33721,7 +33721,7 @@
   "hall": "세우아트센터 (2관)",
   "facilityId": "FC000794",
   "producer": "데이문",
-  "checkedAt": "2026-11-27"
+  "checkedAt": "2026-12-11"
  },
  "PF276730": {
   "id": "PF276730",
@@ -39200,7 +39200,7 @@
   "title": "히든퍼즐",
   "genre": "연극",
   "from": "2026-06-09",
-  "to": "2026-11-30",
+  "to": "2026-12-31",
   "venue": "컬쳐씨어터(구. 휴먼시어터)",
   "area": "서울특별시",
   "openRun": true,
@@ -39213,7 +39213,7 @@
   "hall": "컬쳐씨어터(구. 휴먼시어터) (컬쳐씨어터(구. 휴먼시어터))",
   "facilityId": "FC001207",
   "producer": "유머러스(유머러's)",
-  "checkedAt": "2026-11-23"
+  "checkedAt": "2026-12-11"
  },
  "PF293130": {
   "id": "PF293130",
@@ -40129,7 +40129,7 @@
   "title": "멜로에 차질",
   "genre": "연극",
   "from": "2026-08-07",
-  "to": "2026-12-30",
+  "to": "2027-01-31",
   "venue": "나인진홀 (구.청년극장)",
   "area": "서울특별시",
   "openRun": true,
@@ -45727,7 +45727,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-13",
-  "checkedAt": "2026-11-27"
+  "checkedAt": "2026-12-11"
  },
  "PF306251": {
   "id": "PF306251",
@@ -45764,7 +45764,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-13",
-  "checkedAt": "2026-11-27"
+  "checkedAt": "2026-12-11"
  },
  "PF306264": {
   "id": "PF306264",
@@ -45783,7 +45783,7 @@
    "kids_age_months"
   ],
   "since": "2026-11-13",
-  "checkedAt": "2026-11-27"
+  "checkedAt": "2026-12-11"
  },
  "PF306287": {
   "id": "PF306287",
@@ -47266,7 +47266,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-27"
+  "since": "2026-11-27",
+  "checkedAt": "2026-12-11"
  },
  "PF307514": {
   "id": "PF307514",
@@ -47283,7 +47284,8 @@
   "reasons": [
    "kids_all_ages"
   ],
-  "since": "2026-11-27"
+  "since": "2026-11-27",
+  "checkedAt": "2026-12-11"
  },
  "PF307529": {
   "id": "PF307529",
@@ -47301,7 +47303,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-27"
+  "since": "2026-11-27",
+  "checkedAt": "2026-12-11"
  },
  "PF307537": {
   "id": "PF307537",
@@ -47337,7 +47340,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-11-27"
+  "since": "2026-11-27",
+  "checkedAt": "2026-12-11"
  },
  "PF307576": {
   "id": "PF307576",
@@ -48537,5 +48541,75 @@
    "venue_not_listed"
   ],
   "since": "2026-12-10"
+ },
+ "PF308648": {
+  "id": "PF308648",
+  "title": "극단 아올, 썸데이",
+  "genre": "뮤지컬",
+  "from": "2027-01-23",
+  "to": "2027-01-31",
+  "venue": "소극장 쇠내골",
+  "area": "충청북도",
+  "age": "만 7세 이상",
+  "hall": "소극장 쇠내골 (소극장 쇠내골)",
+  "facilityId": "FC001688",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-11"
+ },
+ "PF308670": {
+  "id": "PF308670",
+  "title": "태우다, 마침내",
+  "genre": "연극",
+  "from": "2026-12-31",
+  "to": "2027-01-10",
+  "venue": "달밤엔씨어터",
+  "area": "서울특별시",
+  "age": "만 13세 이상",
+  "hall": "달밤엔씨어터 (달밤엔씨어터)",
+  "facilityId": "FC001884",
+  "producer": "극단춘자",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-11"
+ },
+ "PF308678": {
+  "id": "PF308678",
+  "title": "미래 극장 연습",
+  "genre": "연극",
+  "from": "2026-12-31",
+  "to": "2027-01-03",
+  "venue": "포스트극장",
+  "area": "서울특별시",
+  "age": "전체 관람가",
+  "hall": "포스트극장 (포스트극장)",
+  "facilityId": "FC000069",
+  "producer": "무한 원숭이 정리",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-11"
+ },
+ "PF308719": {
+  "id": "PF308719",
+  "title": "신데렐라",
+  "genre": "연극",
+  "from": "2026-12-29",
+  "to": "2027-01-31",
+  "venue": "대백프라자",
+  "area": "대구광역시",
+  "age": "전체 관람가",
+  "hall": "대백프라자 (레오문화홀)",
+  "facilityId": "FC000293",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-11"
  }
 }
