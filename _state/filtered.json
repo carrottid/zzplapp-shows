@@ -48434,6 +48434,23 @@
   ],
   "since": "2026-12-09"
  },
+ "PF308445": {
+  "id": "PF308445",
+  "title": "오늘의 운세 수배중",
+  "genre": "연극",
+  "from": "2026-12-16",
+  "to": "2026-12-27",
+  "venue": "설렘아트홀",
+  "area": "서울특별시",
+  "age": "만 12세 이상",
+  "hall": "설렘아트홀 (설렘아트홀)",
+  "facilityId": "FC002819",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-13"
+ },
  "PF308470": {
   "id": "PF308470",
   "title": "그 방의 여자",
@@ -48656,6 +48673,42 @@
    "venue_not_listed"
   ],
   "since": "2026-12-12"
+ },
+ "PF308786": {
+  "id": "PF308786",
+  "title": "권영준 2부작, 소리 속 풍경들",
+  "genre": "연극",
+  "from": "2026-12-28",
+  "to": "2027-01-03",
+  "venue": "씨어터 쿰",
+  "area": "서울특별시",
+  "age": "만 13세 이상",
+  "hall": "씨어터 쿰 (씨어터 쿰)",
+  "facilityId": "FC002588",
+  "producer": "공연제작센터",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-13"
+ },
+ "PF308796": {
+  "id": "PF308796",
+  "title": "인간실격",
+  "genre": "연극",
+  "from": "2027-01-02",
+  "to": "2027-01-10",
+  "venue": "한국콘텐츠진흥원 CKL스테이지",
+  "area": "서울특별시",
+  "age": "15세 이상",
+  "hall": "한국콘텐츠진흥원 CKL스테이지 (한국콘텐츠진흥원 CKL스테이지)",
+  "facilityId": "FC001428",
+  "producer": "이방인(2roomperson)",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-13"
  },
  "PF308809": {
   "id": "PF308809",
