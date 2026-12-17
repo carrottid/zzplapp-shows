@@ -2689,11 +2689,11 @@
   "title": "프리즌",
   "genre": "뮤지컬",
   "from": "2021-05-01",
-  "to": "2026-11-30",
+  "to": "2026-12-31",
   "venue": "에이치씨어터",
   "area": "서울특별시",
   "openRun": true,
-  "age": "만 7세 이상",
+  "age": "만 9세 이상",
   "detailed": true,
   "reasons": [
    "venue_not_listed"
@@ -2702,7 +2702,7 @@
   "hall": "에이치씨어터 (익스트림씨어터 2관)",
   "facilityId": "FC001804",
   "producer": "(주)극단가게",
-  "checkedAt": "2026-11-23"
+  "checkedAt": "2026-12-17"
  },
  "PF173900": {
   "id": "PF173900",
@@ -36396,7 +36396,7 @@
   "title": "불편한 편의점1",
   "genre": "연극",
   "from": "2026-04-03",
-  "to": "2026-12-31",
+  "to": "2027-01-31",
   "venue": "올웨이즈 씨어터(구.아티스탄홀)",
   "area": "서울특별시",
   "openRun": true,
@@ -42570,7 +42570,7 @@
   "title": "더 벙커",
   "genre": "연극",
   "from": "2026-12-01",
-  "to": "2026-12-31",
+  "to": "2027-01-31",
   "venue": "더벙커 전용관",
   "area": "서울특별시",
   "openRun": true,
@@ -46384,7 +46384,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-19",
-  "checkedAt": "2026-12-03"
+  "checkedAt": "2026-12-17"
  },
  "PF306792": {
   "id": "PF306792",
@@ -46459,7 +46459,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-19",
-  "checkedAt": "2026-12-03"
+  "checkedAt": "2026-12-17"
  },
  "PF306845": {
   "id": "PF306845",
@@ -46478,7 +46478,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-19",
-  "checkedAt": "2026-12-03"
+  "checkedAt": "2026-12-17"
  },
  "PF306849": {
   "id": "PF306849",
@@ -46497,7 +46497,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-19",
-  "checkedAt": "2026-12-03"
+  "checkedAt": "2026-12-17"
  },
  "PF306857": {
   "id": "PF306857",
@@ -46515,7 +46515,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-19",
-  "checkedAt": "2026-12-03"
+  "checkedAt": "2026-12-17"
  },
  "PF306885": {
   "id": "PF306885",
@@ -47825,7 +47825,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-12-03"
+  "since": "2026-12-03",
+  "checkedAt": "2026-12-17"
  },
  "PF307948": {
   "id": "PF307948",
@@ -47843,7 +47844,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-12-03"
+  "since": "2026-12-03",
+  "checkedAt": "2026-12-17"
  },
  "PF307958": {
   "id": "PF307958",
@@ -47860,7 +47862,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-12-03"
+  "since": "2026-12-03",
+  "checkedAt": "2026-12-17"
  },
  "PF307959": {
   "id": "PF307959",
@@ -47878,7 +47881,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-12-03"
+  "since": "2026-12-03",
+  "checkedAt": "2026-12-17"
  },
  "PF307962": {
   "id": "PF307962",
@@ -47896,7 +47900,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-12-03"
+  "since": "2026-12-03",
+  "checkedAt": "2026-12-17"
  },
  "PF307966": {
   "id": "PF307966",
@@ -47932,7 +47937,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-12-03"
+  "since": "2026-12-03",
+  "checkedAt": "2026-12-17"
  },
  "PF307970": {
   "id": "PF307970",
@@ -47949,7 +47955,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-12-03"
+  "since": "2026-12-03",
+  "checkedAt": "2026-12-17"
  },
  "PF307974": {
   "id": "PF307974",
@@ -47967,7 +47974,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-12-03"
+  "since": "2026-12-03",
+  "checkedAt": "2026-12-17"
  },
  "PF307976": {
   "id": "PF307976",
@@ -47985,7 +47993,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-12-03"
+  "since": "2026-12-03",
+  "checkedAt": "2026-12-17"
  },
  "PF307988": {
   "id": "PF307988",
@@ -48003,7 +48012,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-12-03"
+  "since": "2026-12-03",
+  "checkedAt": "2026-12-17"
  },
  "PF308012": {
   "id": "PF308012",
@@ -48021,7 +48031,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-12-03"
+  "since": "2026-12-03",
+  "checkedAt": "2026-12-17"
  },
  "PF308019": {
   "id": "PF308019",
@@ -48057,7 +48068,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-12-03"
+  "since": "2026-12-03",
+  "checkedAt": "2026-12-17"
  },
  "PF308059": {
   "id": "PF308059",
@@ -48164,6 +48176,24 @@
    "venue_not_listed"
   ],
   "since": "2026-12-04"
+ },
+ "PF308114": {
+  "id": "PF308114",
+  "title": "멜로에 차질",
+  "genre": "연극",
+  "from": "2026-12-31",
+  "to": "2027-02-14",
+  "venue": "런던스테이지 [대전 중구]",
+  "area": "대전광역시",
+  "age": "14세 이상",
+  "hall": "런던스테이지 [대전 중구] (런던스테이지(2F))",
+  "facilityId": "FC004785",
+  "producer": "(주)아신아트컴퍼니",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-17"
  },
  "PF308116": {
   "id": "PF308116",
@@ -48565,6 +48595,24 @@
    "openrun_flag"
   ],
   "since": "2026-12-10"
+ },
+ "PF308536": {
+  "id": "PF308536",
+  "title": "보잉보잉",
+  "genre": "연극",
+  "from": "2027-01-07",
+  "to": "2027-03-14",
+  "venue": "BNK부산은행 조은극장",
+  "area": "부산광역시",
+  "age": "12세 이상",
+  "hall": "BNK부산은행 조은극장 (1관)",
+  "facilityId": "FC001246",
+  "producer": "극단 두레",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-17"
  },
  "PF308553": {
   "id": "PF308553",
@@ -49007,5 +49055,41 @@
    "venue_not_listed"
   ],
   "since": "2026-12-16"
+ },
+ "PF309078": {
+  "id": "PF309078",
+  "title": "일어나라 팔복아",
+  "genre": "연극",
+  "from": "2027-01-01",
+  "to": "2027-02-28",
+  "venue": "미래아트홀",
+  "area": "서울특별시",
+  "age": "만 7세 이상",
+  "hall": "미래아트홀 (미래아트홀)",
+  "facilityId": "FC004394",
+  "producer": "극단 길손, 극단 다미",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-17"
+ },
+ "PF309081": {
+  "id": "PF309081",
+  "title": "장수탕 선녀님",
+  "genre": "뮤지컬",
+  "from": "2027-01-23",
+  "to": "2027-01-24",
+  "venue": "강동아트센터",
+  "area": "서울특별시",
+  "age": "24개월 이상",
+  "hall": "강동아트센터 (대극장 한강)",
+  "facilityId": "FC000028",
+  "producer": "할리퀸크리에이션즈(주)",
+  "detailed": true,
+  "reasons": [
+   "kids_age_months"
+  ],
+  "since": "2026-12-17"
  }
 }
