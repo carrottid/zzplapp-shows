@@ -54,11 +54,26 @@
       "genre": "뮤지컬",
       "from": "2027-02-02",
       "to": "2027-04-11",
-      "venue": "예그린씨어터",
+      "venue": "et theatre 1 (구. 눈빛극장) (이티 씨어터 원)",
       "links": [
         {
           "name": "티켓링크",
           "url": "https://www.ticketlink.co.kr/help/notice/66887"
+        }
+      ],
+      "note": "예매처 티켓오픈 공지로 자동 임시 등록(결정 190)"
+    },
+    "MN126018053": {
+      "title": "노트르담 드 파리",
+      "genre": "뮤지컬",
+      "from": "2027-03-17",
+      "to": "2027-05-23",
+      "venue": "블루스퀘어 (우리은행홀)",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018053_p.gif",
+      "links": [
+        {
+          "name": "NOL 티켓",
+          "url": "https://nol.yanolja.com/ticket/products/26018053"
         }
       ],
       "note": "예매처 티켓오픈 공지로 자동 임시 등록(결정 190)"
