@@ -19684,7 +19684,7 @@
   "title": "나의PS파트너",
   "genre": "연극",
   "from": "2024-02-03",
-  "to": "2026-12-31",
+  "to": "2027-01-31",
   "venue": "마루아트홀",
   "area": "서울특별시",
   "openRun": true,
@@ -24981,7 +24981,7 @@
   "title": "701호",
   "genre": "연극",
   "from": "2024-10-09",
-  "to": "2026-12-31",
+  "to": "2027-01-31",
   "venue": "우리소극장 [대학로]",
   "area": "서울특별시",
   "openRun": true,
@@ -33712,7 +33712,7 @@
   "venue": "세우아트센터",
   "area": "서울특별시",
   "openRun": true,
-  "age": "만 8세 이상",
+  "age": "만 6세 이상",
   "detailed": true,
   "reasons": [
    "venue_not_listed"
@@ -33721,7 +33721,7 @@
   "hall": "세우아트센터 (2관)",
   "facilityId": "FC000794",
   "producer": "데이문",
-  "checkedAt": "2026-12-11"
+  "checkedAt": "2026-12-25"
  },
  "PF276730": {
   "id": "PF276730",
@@ -39213,7 +39213,7 @@
   "hall": "컬쳐씨어터(구. 휴먼시어터) (컬쳐씨어터(구. 휴먼시어터))",
   "facilityId": "FC001207",
   "producer": "유머러스(유머러's)",
-  "checkedAt": "2026-12-11"
+  "checkedAt": "2026-12-25"
  },
  "PF293130": {
   "id": "PF293130",
@@ -45784,7 +45784,7 @@
    "kids_age_months"
   ],
   "since": "2026-11-13",
-  "checkedAt": "2026-12-11"
+  "checkedAt": "2026-12-25"
  },
  "PF306287": {
   "id": "PF306287",
@@ -47287,7 +47287,7 @@
    "kids_all_ages"
   ],
   "since": "2026-11-27",
-  "checkedAt": "2026-12-11"
+  "checkedAt": "2026-12-25"
  },
  "PF307529": {
   "id": "PF307529",
@@ -47306,7 +47306,7 @@
    "venue_not_listed"
   ],
   "since": "2026-11-27",
-  "checkedAt": "2026-12-11"
+  "checkedAt": "2026-12-25"
  },
  "PF307537": {
   "id": "PF307537",
@@ -48699,7 +48699,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-12-11"
+  "since": "2026-12-11",
+  "checkedAt": "2026-12-25"
  },
  "PF308670": {
   "id": "PF308670",
@@ -48717,7 +48718,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-12-11"
+  "since": "2026-12-11",
+  "checkedAt": "2026-12-25"
  },
  "PF308678": {
   "id": "PF308678",
@@ -48735,7 +48737,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-12-11"
+  "since": "2026-12-11",
+  "checkedAt": "2026-12-25"
  },
  "PF308719": {
   "id": "PF308719",
@@ -48752,7 +48755,8 @@
   "reasons": [
    "venue_not_listed"
   ],
-  "since": "2026-12-11"
+  "since": "2026-12-11",
+  "checkedAt": "2026-12-25"
  },
  "PF308760": {
   "id": "PF308760",
@@ -49502,5 +49506,95 @@
    "venue_not_listed"
   ],
   "since": "2026-12-24"
+ },
+ "PF309542": {
+  "id": "PF309542",
+  "title": "더 북: 성경이 된 사람들",
+  "genre": "뮤지컬",
+  "from": "2027-02-13",
+  "to": "2027-06-05",
+  "venue": "광야아트센터",
+  "area": "서울특별시",
+  "age": "8세 이상",
+  "hall": "광야아트센터 (광야아트센터)",
+  "facilityId": "FC002226",
+  "producer": "극단 광야",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-25"
+ },
+ "PF309543": {
+  "id": "PF309543",
+  "title": "용인어린이상상의숲 공연놀이터, 재주 많은 세 친구",
+  "genre": "연극",
+  "from": "2027-01-23",
+  "to": "2027-01-31",
+  "venue": "용인어린이상상의숲",
+  "area": "경기도",
+  "age": "36개월 이상",
+  "hall": "용인어린이상상의숲 (공연놀이터)",
+  "facilityId": "FC002081",
+  "producer": "창작집단 탈무드",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-25"
+ },
+ "PF309549": {
+  "id": "PF309549",
+  "title": "사랑해 엄마",
+  "genre": "연극",
+  "from": "2027-02-27",
+  "to": "2027-02-28",
+  "venue": "구미시문화예술회관",
+  "area": "경상북도",
+  "age": "8세 이상",
+  "hall": "구미시문화예술회관 (대공연장)",
+  "facilityId": "FC000518",
+  "producer": "(주)위아더컬쳐, (주)조이컬쳐스, 안녕컴퍼니",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-25"
+ },
+ "PF309560": {
+  "id": "PF309560",
+  "title": "12: 26",
+  "genre": "뮤지컬",
+  "from": "2027-01-14",
+  "to": "2027-01-17",
+  "venue": "보라 아트홀(구. 지구인아트홀)",
+  "area": "서울특별시",
+  "age": "만 12세 이상",
+  "hall": "보라 아트홀(구. 지구인아트홀) (보라 아트홀(구. 지구인아트홀))",
+  "facilityId": "FC001250",
+  "producer": "project123 (프로젝트123)",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-25"
+ },
+ "PF309578": {
+  "id": "PF309578",
+  "title": "예술 보존의 법칙",
+  "genre": "연극",
+  "from": "2027-01-06",
+  "to": "2027-01-10",
+  "venue": "문래예술공장",
+  "area": "서울특별시",
+  "age": "만 12세 이상",
+  "hall": "문래예술공장 (박스씨어터)",
+  "facilityId": "FC001386",
+  "producer": "극단 심연, 빅루트 엔터테인먼트",
+  "detailed": true,
+  "reasons": [
+   "venue_not_listed"
+  ],
+  "since": "2026-12-25"
  }
 }
