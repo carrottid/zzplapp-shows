@@ -92,6 +92,53 @@
         }
       ],
       "note": "예매처 티켓오픈 공지로 자동 임시 등록(결정 190)"
+    },
+    "MN126018148": {
+      "title": "2061년",
+      "genre": "뮤지컬",
+      "from": "2027-01-25",
+      "to": "2027-01-25",
+      "venue": "NOL 씨어터 합정(구, 신한카드 SOL페이 스퀘어) (동양생명홀)",
+      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26018148_p.gif",
+      "links": [
+        {
+          "name": "NOL 티켓",
+          "url": "https://nol.yanolja.com/ticket/products/26018148"
+        }
+      ],
+      "note": "예매처 티켓오픈 공지로 자동 임시 등록(결정 190)"
+    },
+    "MN466911": {
+      "title": "밤마다 그 집을 배회하던 어떤 것에 대한 이야기",
+      "genre": "연극",
+      "from": "2027-02-02",
+      "to": "2027-04-25",
+      "venue": "링크아트센터드림 (드림2관)",
+      "links": [
+        {
+          "name": "티켓링크",
+          "url": "https://www.ticketlink.co.kr/help/notice/66911"
+        },
+        {
+          "name": "예스24",
+          "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19045"
+        }
+      ],
+      "note": "예매처 티켓오픈 공지로 자동 임시 등록(결정 190)"
+    },
+    "MN466908": {
+      "title": "하트비트: 심폐소생일지",
+      "genre": "뮤지컬",
+      "from": "2027-01-05",
+      "to": "2027-01-06",
+      "venue": "링크아트센터드림 (드림3관)",
+      "links": [
+        {
+          "name": "티켓링크",
+          "url": "https://www.ticketlink.co.kr/help/notice/66908"
+        }
+      ],
+      "note": "예매처 티켓오픈 공지로 자동 임시 등록(결정 190)"
     }
   },
   "moved": {},
